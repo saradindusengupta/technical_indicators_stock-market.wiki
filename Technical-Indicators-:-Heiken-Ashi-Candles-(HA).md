@@ -24,8 +24,10 @@ or Lowest value in the set
 ## **Constructing the Chart**
 
 The Heikin-Ashi chart is constructed like a regular candlestick chart (except with the new values above). The time series is defined by the user--depending on the type of chart desired (daily, hourly, etc.). The down days are represented by filled bars, while the up days are represented by empty bars. Finally, all of the same candlestick patterns apply.
- _Normal Candlestick chart_
+ 
+_Normal Candlestick chart_
 ![Normal Candlestick chart](http://i.investopedia.com/inv/articles/site/techanalysis/092204_1.gif)
+
  _Heikin-Ashi chart_
 ![Heikin-Ashi chart:](http://i.investopedia.com/inv/articles/site/techanalysis/092204_2.gif)
 
