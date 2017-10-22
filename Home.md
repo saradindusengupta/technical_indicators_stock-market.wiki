@@ -47,6 +47,7 @@ There are three types of trends:
 * _Uptrend_
 * _Downtrend_
 * _Sideways / Horizontal Trends_
+
 Sideways or horizontal trends occur when there is little movement up or down in the peaks and troughs of a trend. If you want to get technical, you might even say that a sideways trend is actually the absence of any well-defined trend in either direction. (For more insight, see Peak-And-Trough Analysis).
 
 ## **Trend Lengths**
